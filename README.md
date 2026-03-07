@@ -89,10 +89,10 @@ Exemplos:
 
 Esse modelo gera os **nodes da arquitetura**.
 
-![Model detection AWS](stride_result\aws\aws_arch_components.jpg)
+![Model detection AWS](stride_result/aws/aws_arch_components.jpg)
 
 
-![Model detection AZURE](stride_result\azure\azure_arch_components.jpg)
+![Model detection AZURE](stride_result/azure/azure_arch_components.jpg)
 
 ---
 
@@ -102,10 +102,10 @@ Responsável por identificar **setas e fluxos entre serviços**.
 
 Esse modelo permite extrair as **relações entre componentes**, formando os **edges do grafo**.
 
-![Model detection AWS](stride_result\aws\aws_arch_flow.jpg)
+![Model detection AWS](stride_result/aws/aws_arch_flow.jpg)
 
 
-![Model detection AZURE](stride_result\azure\azure_arch_flow.jpg)
+![Model detection AZURE](stride_result/azure/azure_arch_flow.jpg)
 
 ---
 
@@ -152,10 +152,10 @@ Modelo de conexões → **Edges**
 
 O resultado é um **grafo arquitetural** representando a estrutura do sistema.
 
-![Graph AWS](stride_result\aws\aws_arch_solution_overlay.png)
+![Graph AWS](stride_result/aws/aws_arch_solution_overlay.png)
 
 
-![Graph AZURE](stride_result\azure\azure_arch_solution_overlay.png)
+![Graph AZURE](stride_result/azure/azure_arch_solution_overlay.png)
 
 
 ---
