@@ -229,6 +229,17 @@ O sistema é capaz de:
 ✅ Construir o grafo da arquitetura  
 ✅ Aplicar STRIDE automaticamente  
 ✅ Gerar possíveis riscos de segurança
+
+### 🔎 Exemplos de Análises Geradas
+
+Abaixo estão exemplos de análises de ameaças geradas pelo sistema para arquiteturas cloud:
+
+☁️ **AWS Architecture Analysis**  
+➡️ [Ver resultado da análise STRIDE](stride_result/aws/dfd_report.md)
+
+☁️ **Azure Architecture Analysis**  
+➡️ [Ver resultado da análise STRIDE](stride_result/azure/dfd_report.md)
+
 ---
 
 # 🤗 Modelos e Dataset
